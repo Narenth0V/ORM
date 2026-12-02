@@ -40,6 +40,6 @@ from .models import Order
 admin.site.register(Order)
 ```
 # OUTPUT:
-(<ORM/Screenshot 2026-12-02 102926.png>)
+![alt text](<ORM/Screenshot 2026-12-02 102926.png>)
 # RESULT
 Thus the program for creating a database using ORM hass been executed successfully
